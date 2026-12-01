@@ -2,9 +2,9 @@
   {
     "name": "latest",
     "display": "v2026.1 (STS)",
-    "version": "2026.1.3.1",
+    "version": "2026.1.3.2",
     "versionShort": "2026.1.3",
-    "appVersion": "2026.1.3.1-b6"
+    "appVersion": "2026.1.3.2-b1"
   },
   {
     "name": "v2025.2",
